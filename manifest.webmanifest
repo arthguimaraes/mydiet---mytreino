@@ -1,0 +1,51 @@
+{
+ "name": "MyDiet",
+ "short_name": "MyDiet",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#2463d6",
+ "theme_color": "#2463d6",
+ "lang": "pt-BR",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Beber água (+250 ml)",
+   "short_name": "Água",
+   "url": "/?acao=agua",
+   "icons": [
+    {
+     "src": "agua.png",
+     "sizes": "96x96",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Marcar refeição como comida",
+   "short_name": "Comi",
+   "url": "/?acao=comi",
+   "icons": [
+    {
+     "src": "comi.png",
+     "sizes": "96x96",
+     "type": "image/png"
+    }
+   ]
+  }
+ ],
+ "id": "/"
+}

@@ -1,0 +1,28 @@
+{
+ "name": "MyTreino",
+ "short_name": "MyTreino",
+ "id": "/treino.html",
+ "start_url": "/treino.html",
+ "scope": "/treino",
+ "display": "standalone",
+ "background_color": "#0a0a0a",
+ "theme_color": "#111111",
+ "icons": [
+  {
+   "src": "treino-180.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "treino-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "treino-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
